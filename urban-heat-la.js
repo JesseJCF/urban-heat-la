@@ -1,27 +1,3 @@
-/*
- * LA Land Surface Temperature / Heat Index Viewer — Earth Engine App
- * v2.4 — The Download popup (bottom-right) no longer offers per-layer
- * GeoTIFF export options. It now shows a static "data under review"
- * notice with a placeholder contact line. All download-only plumbing
- * (raw/native-unit image caching, resolved-asset-ID tracking, the
- * getDownloadURL() export logic, and the per-layer option buttons) has
- * been removed since nothing else in the app depended on it.
- *
- * Heat Index uses a continuous ramp built from NWS Heat Index Chart
- * colors (green -> yellow -> orange -> red -> magenta) instead of its
- * old generic palette. The map itself is NOT classified/discrete —
- * but the click-to-sample tool still reports which NWS risk category
- * (Caution, Extreme Caution, Danger, etc.) a sampled mean value falls
- * into, using the same thresholds the chart is based on. LST and Air
- * Temperature are unchanged (continuous, as before).
- *
- * Only one raster is ever shown on the map at a time. Switching layers
- * also swaps the legend, the acquisition-date readout, and the unit
- * used by the click-to-sample tool.
- *
- * Paste directly into the GEE Code Editor (code.earthengine.google.com).
- */
-
 // ============================================================
 // PART 1 — CONFIG, LAYER REGISTRY, ASSET LOADING
 // ============================================================
